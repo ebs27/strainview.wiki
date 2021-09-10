@@ -1,8 +1,4 @@
 Test:
 <dl>
-  <dt>Definition list</dt>
-  <dd>Is something people use sometimes.</dd>
-
-  <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+https://knowledge.ni.com/KnowledgeArticleDetails?id=kA00Z000000PA73SAG&l=en-US
 </dl>
